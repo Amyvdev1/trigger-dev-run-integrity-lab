@@ -1,0 +1,16 @@
+test_expired_approval_refused (test_approval.ApprovalNegativeTests.test_expired_approval_refused) ... ok
+test_plan_dedupes_items (test_approval.ApprovalNegativeTests.test_plan_dedupes_items) ... ok
+test_reapply_is_noop (test_approval.ApprovalNegativeTests.test_reapply_is_noop) ... ok
+test_self_approval_refused (test_approval.ApprovalNegativeTests.test_self_approval_refused) ... ok
+test_tampered_plan_refused (test_approval.ApprovalNegativeTests.test_tampered_plan_refused) ... ok
+test_as_reported_leaves_orphan_and_reconciler_flags_it (test_lab.Trigger5106.test_as_reported_leaves_orphan_and_reconciler_flags_it) ... ok
+test_negative_live_queued_run_not_flagged (test_lab.Trigger5106.test_negative_live_queued_run_not_flagged) ... ok
+test_patched_records_failure (test_lab.Trigger5106.test_patched_records_failure) ... ok
+test_long_outage_breaks_all_as_reported_but_not_patched (test_lab.Trigger5120.test_long_outage_breaks_all_as_reported_but_not_patched) ... ok
+test_negative_healthy_schedule_not_overdue (test_lab.Trigger5120.test_negative_healthy_schedule_not_overdue) ... ok
+test_no_outage_no_broken (test_lab.Trigger5120.test_no_outage_no_broken) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK

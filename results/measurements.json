@@ -1,0 +1,84 @@
+{
+  "generated_by": "run_lab.py",
+  "seed_base": 5120,
+  "5106_as_reported": {
+    "runs": 200,
+    "dead_lettered": 200,
+    "left_QUEUED_without_message": 200,
+    "marked_SYSTEM_FAILURE": 0
+  },
+  "5106_patched": {
+    "runs": 200,
+    "dead_lettered": 200,
+    "left_QUEUED_without_message": 0,
+    "marked_SYSTEM_FAILURE": 200
+  },
+  "5120_outage_grid": {
+    "10s": {
+      "trials": 30,
+      "schedules": 123,
+      "broken_as_reported_mean": 0.0,
+      "broken_as_reported_min_max": [
+        0,
+        0
+      ],
+      "broken_patched_total": 0,
+      "reconciler_found_all_broken": true,
+      "reconciler_false_positives": 0
+    },
+    "20s": {
+      "trials": 30,
+      "schedules": 123,
+      "broken_as_reported_mean": 0.8,
+      "broken_as_reported_min_max": [
+        0,
+        3
+      ],
+      "broken_patched_total": 0,
+      "reconciler_found_all_broken": true,
+      "reconciler_false_positives": 0
+    },
+    "35s": {
+      "trials": 30,
+      "schedules": 123,
+      "broken_as_reported_mean": 27.77,
+      "broken_as_reported_min_max": [
+        20,
+        37
+      ],
+      "broken_patched_total": 0,
+      "reconciler_found_all_broken": true,
+      "reconciler_false_positives": 0
+    },
+    "60s": {
+      "trials": 30,
+      "schedules": 123,
+      "broken_as_reported_mean": 77.47,
+      "broken_as_reported_min_max": [
+        66,
+        88
+      ],
+      "broken_patched_total": 0,
+      "reconciler_found_all_broken": true,
+      "reconciler_false_positives": 0
+    },
+    "120s": {
+      "trials": 30,
+      "schedules": 123,
+      "broken_as_reported_mean": 123.0,
+      "broken_as_reported_min_max": [
+        123,
+        123
+      ],
+      "broken_patched_total": 0,
+      "reconciler_found_all_broken": true,
+      "reconciler_false_positives": 0
+    }
+  },
+  "repair_plan": {
+    "broken_found": 27,
+    "applies": 3,
+    "repairs_executed": 27,
+    "digest": "6378903f84bd25d8f38d6b2fd40c8a1b610d18b8fd1966e4f63b11c6ef97d84b"
+  }
+}
